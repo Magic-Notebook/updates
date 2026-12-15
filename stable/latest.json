@@ -1,15 +1,15 @@
 {
-  "version": "1.3.1",
+  "version": "1.4.0",
   "notes": "See the assets to download this version.",
-  "pub_date": "2026-09-30T13:07:47.000Z",
+  "pub_date": "2026-12-15T14:06:09.000Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHFhbnFvZUdHcStuZENpQnZKbXZuQzBkcFB2K2ZBRjNaQVliQVlNZjlrUzhQZnIveU92VDc2OWs2b3ZtMDQ3Z1NrRy9vTWYwMDJWTXY4b0trOEVPeUI3Znh4bXRBeHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwNzcwODQxCWZpbGU6TWFnaWMgTm90ZWJvb2suYXBwLnRhci5negprMC9mZmtMTmpEbVYvQ2l4akJmOW5lOU5XZzlldkpZTzZCanpKNHlwQUovUEQxUVB0ZHIrSzhoNTQzRUp6UDBKUGRYVG1uU0dOOHVWYVNPcGM4dnJEUT09Cg==",
-      "url": "https://github.com/Magic-Notebook/updates/releases/download/v1.3.1/MagicNotebook-1.3.1.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHFhbnFvZUdHcTVHSkNIazV5eGtTdHdnYkREWjE2Tmhwcm1sOGxOSmJldG4wUWV4V3VaOUJIQnpacU1sTG1DSDA3WXRzOG9NTjZYVy9zbzNheXQwYWZyeUQ2NjFFRlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQyOTE3CWZpbGU6TWFnaWMgTm90ZWJvb2suYXBwLnRhci5negl2ZXJzaW9uOjEuNC4wClN2MStFS2ZxNDBNQ1ZkVTR1V0V0cXZBRkZUOEpXV0NsbUNaZjNhOGJNS3Mrc3pMaDk0eHpsM24yTE4wTFB5dWFpYnAwbkFlN2xTTzRwOHEzNkRoVEN3PT0K",
+      "url": "https://github.com/Magic-Notebook/updates/releases/download/v1.4.0/MagicNotebook-1.4.0.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHFhbnFvZUdHcStuZENpQnZKbXZuQzBkcFB2K2ZBRjNaQVliQVlNZjlrUzhQZnIveU92VDc2OWs2b3ZtMDQ3Z1NrRy9vTWYwMDJWTXY4b0trOEVPeUI3Znh4bXRBeHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwNzcwODQxCWZpbGU6TWFnaWMgTm90ZWJvb2suYXBwLnRhci5negprMC9mZmtMTmpEbVYvQ2l4akJmOW5lOU5XZzlldkpZTzZCanpKNHlwQUovUEQxUVB0ZHIrSzhoNTQzRUp6UDBKUGRYVG1uU0dOOHVWYVNPcGM4dnJEUT09Cg==",
-      "url": "https://github.com/Magic-Notebook/updates/releases/download/v1.3.1/MagicNotebook-1.3.1.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHFhbnFvZUdHcTVHSkNIazV5eGtTdHdnYkREWjE2Tmhwcm1sOGxOSmJldG4wUWV4V3VaOUJIQnpacU1sTG1DSDA3WXRzOG9NTjZYVy9zbzNheXQwYWZyeUQ2NjFFRlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQyOTE3CWZpbGU6TWFnaWMgTm90ZWJvb2suYXBwLnRhci5negl2ZXJzaW9uOjEuNC4wClN2MStFS2ZxNDBNQ1ZkVTR1V0V0cXZBRkZUOEpXV0NsbUNaZjNhOGJNS3Mrc3pMaDk0eHpsM24yTE4wTFB5dWFpYnAwbkFlN2xTTzRwOHEzNkRoVEN3PT0K",
+      "url": "https://github.com/Magic-Notebook/updates/releases/download/v1.4.0/MagicNotebook-1.4.0.app.tar.gz"
     }
   }
 }
