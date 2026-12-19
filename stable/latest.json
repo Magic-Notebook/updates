@@ -1,15 +1,15 @@
 {
-  "version": "1.4.0",
-  "notes": "See the assets to download this version.",
-  "pub_date": "2026-12-15T14:06:09.000Z",
+  "version": "1.4.1",
+  "notes": "Fixes rendering issues on macOS after a WebKit update.",
+  "pub_date": "2026-12-19T21:00:52.000Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHFhbnFvZUdHcTVHSkNIazV5eGtTdHdnYkREWjE2Tmhwcm1sOGxOSmJldG4wUWV4V3VaOUJIQnpacU1sTG1DSDA3WXRzOG9NTjZYVy9zbzNheXQwYWZyeUQ2NjFFRlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQyOTE3CWZpbGU6TWFnaWMgTm90ZWJvb2suYXBwLnRhci5negl2ZXJzaW9uOjEuNC4wClN2MStFS2ZxNDBNQ1ZkVTR1V0V0cXZBRkZUOEpXV0NsbUNaZjNhOGJNS3Mrc3pMaDk0eHpsM24yTE4wTFB5dWFpYnAwbkFlN2xTTzRwOHEzNkRoVEN3PT0K",
-      "url": "https://github.com/Magic-Notebook/updates/releases/download/v1.4.0/MagicNotebook-1.4.0.app.tar.gz"
+      "url": "https://github.com/Magic-Notebook/updates/releases/download/v1.4.1/MagicNotebook-1.4.1.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHFhbnFvZUdHcXhlb1pUM0RBMmdQT1lzSHpGOERrMlNkYm9KK0QyTU9KcFpIY01WSStjRHg1MUhNYWdQQ1M2alM1a3pXTlQ4NUlSZ3RHT0I5ZVBsaEFZTXhickZJK2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzEzNTYxCWZpbGU6TWFnaWMgTm90ZWJvb2suYXBwLnRhci5negl2ZXJzaW9uOjEuNC4xCjdCUW9SSVE3S2FscC9oVXNxNUFlNXE3d0tMY0UraW8vL3UvSld3OXpQNHR2cUZMTnQxVnorUkpobnhtOHhNSFA5TG54WisyanZXdXRUZmFJK2p0eERnPT0K"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHFhbnFvZUdHcTVHSkNIazV5eGtTdHdnYkREWjE2Tmhwcm1sOGxOSmJldG4wUWV4V3VaOUJIQnpacU1sTG1DSDA3WXRzOG9NTjZYVy9zbzNheXQwYWZyeUQ2NjFFRlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzQyOTE3CWZpbGU6TWFnaWMgTm90ZWJvb2suYXBwLnRhci5negl2ZXJzaW9uOjEuNC4wClN2MStFS2ZxNDBNQ1ZkVTR1V0V0cXZBRkZUOEpXV0NsbUNaZjNhOGJNS3Mrc3pMaDk0eHpsM24yTE4wTFB5dWFpYnAwbkFlN2xTTzRwOHEzNkRoVEN3PT0K",
-      "url": "https://github.com/Magic-Notebook/updates/releases/download/v1.4.0/MagicNotebook-1.4.0.app.tar.gz"
+      "url": "https://github.com/Magic-Notebook/updates/releases/download/v1.4.1/MagicNotebook-1.4.1.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTTHFhbnFvZUdHcXhlb1pUM0RBMmdQT1lzSHpGOERrMlNkYm9KK0QyTU9KcFpIY01WSStjRHg1MUhNYWdQQ1M2alM1a3pXTlQ4NUlSZ3RHT0I5ZVBsaEFZTXhickZJK2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzEzNTYxCWZpbGU6TWFnaWMgTm90ZWJvb2suYXBwLnRhci5negl2ZXJzaW9uOjEuNC4xCjdCUW9SSVE3S2FscC9oVXNxNUFlNXE3d0tMY0UraW8vL3UvSld3OXpQNHR2cUZMTnQxVnorUkpobnhtOHhNSFA5TG54WisyanZXdXRUZmFJK2p0eERnPT0K"
     }
   }
 }
